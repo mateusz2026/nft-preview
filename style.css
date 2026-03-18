@@ -1,0 +1,134 @@
+body{
+	margin:0;
+	padding:0;
+	min-height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	box-sizing:border-box;
+	background-color:hsl(217, 54%, 11%);
+	font-family: "Outfit", sans-serif;
+        font-size:18px;
+}
+
+.main-img{
+	display:block;
+	max-width:100%;
+	height:auto;
+	border-radius:7px;
+}
+
+.container{
+	background-color:hsl(216, 50%, 16%);
+	max-width:330px;
+	padding:20px;
+	border-radius:20px;
+}
+
+header{
+	color:hsl(0, 0%, 100%);
+}
+
+.info{
+	border-bottom:1px solid hsl(215, 32%, 27%);
+	padding-bottom:30px;
+}
+
+.eth{
+	font-weight:400;
+	color:hsl(178, 100%, 50%);
+}
+
+.days{
+	font-weight:400;
+	color:hsl(215, 51%, 70%);
+}
+
+p{
+	font-weight:300;
+	color:hsl(215, 51%, 70%);
+}
+
+.info{
+	display:flex;
+	justify-content:space-between;
+
+}
+.eth-img{
+	margin-right:5px;
+}
+
+.days-img{
+	margin-right:10px;
+}
+
+.author-img{
+	width:40px;
+	height:40px;
+	border-radius:50%;
+	border:1px solid hsl(0, 0%, 100%); 
+}
+
+footer{
+	display:flex;
+	gap:20px;
+	align-items:center;
+}
+
+.name{
+	color:hsl(0, 0%, 100%);
+}
+
+header:hover,.name:hover{
+	color:hsl(178, 100%, 50%);
+	cursor:pointer;
+
+}
+.img-container{
+	position:relative;
+	cursor:pointer;
+}
+
+.overlay{
+	position:absolute;
+	top:0;
+	left:0;
+	width:100%;
+	height:100%;
+	background-color:hsl(178, 100%, 50%, 0.5);
+
+	display:flex;
+	justify-content:center;
+	align-items:center;
+
+	opacity:0;
+	border-radius:10px;
+	transition:0.3s;
+}
+
+.img-container:hover .overlay{
+	opacity:1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
